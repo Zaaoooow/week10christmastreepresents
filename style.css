@@ -1,0 +1,172 @@
+/* website styling goes here */
+
+/*general styling */
+* {
+   box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 30px;
+    background-color: #F5F0E7;
+    color: #333C32;
+    font-family: Georgia, serif;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Website header */
+
+header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+header h1 {
+    font-size: 38px;
+    letter-spacing: 3px;
+    margin: 8px;
+}
+
+header p {
+    color: #81796C;
+    font-size: 14px;
+}
+
+/* main editor layout */
+
+main {
+    display: grid;
+    grid-template-columns: 220px minmax(0, 1fr) 220px;
+    gap: 25px;
+    max-width: 1300px;
+    width: 100%;
+    flex: 1;
+    margin: 0 auto;
+    align-items: stretch;
+}
+
+/* side panels */
+
+.decorations,
+.settings {
+    background-color: #FFFCF6;
+    padding: 25px;
+    border-radius: 12px;
+    min-height: 0;
+}
+
+.decorations h2,
+.settings h2 {
+    font-size: 17px;
+    margin-top: 0;
+}
+
+/* Center tree area */
+
+.tree-area {
+    background-color: #FFFCF6;
+    border-radius: 12px;
+    min-height: 0;
+    padding: 30px;
+    text-align: center;
+}
+
+.tree-area h2 {
+    font-size: 20px;
+}
+
+.tree {
+    font-size: 170px;
+    margin-top: 35px;
+
+    position: relative;
+    width: 300px;
+    height: 370px;
+    margin: 35px auto 0;
+}
+
+.presents {
+    margin-top: 20px;
+}
+
+/* smaller screens */
+
+@media(max-width: 850px) {
+    main {
+        grid-template-columns: 1fr;
+    }
+
+    .decorations,
+    .settings {
+        min-height: auto;
+    }
+}
+
+/* christimas tree */
+
+/* tree vranches */
+
+.tree-layer {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 0;
+    height: 0;
+    border-left: 110px solid transparent;
+    border-right: 110px solid transparent;
+    border-bottom: 140px solid #315B3D;
+}
+
+.layer-1 {
+    top: 35px;
+    border-left-width: 75px;
+    border-right-width: 75px;
+    border-bottom-width: 115px;
+}
+
+.layer-2 {
+    top: 100px;
+    border-bottom-color: #285238;
+}
+
+.layer-3 {
+    top: 175px;
+    border-bottom-color: #21452F;
+}
+
+/* Tree star */
+
+.tree-star {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    color: #D5A94F;
+    font-size: 38px;
+    z-index: 2;
+}
+
+/* Tree trunk */
+
+.tree-trunk {
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 38px;
+    height: 65px;
+    background-color: #795238;
+    z-index: 0;
+}
+
+
+/* ornamaent selection */
+
+.ornament-options {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 20px;
+}
